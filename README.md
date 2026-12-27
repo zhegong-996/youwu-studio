@@ -6,19 +6,19 @@
 
 | 电脑 | 安装包 |
 | --- | --- |
-| Mac · Apple 芯片 | [下载 Mac 版](https://github.com/zhegong-996/youwu-studio/releases/download/0.1.26/Youwu-0.1.26-mac-arm64.dmg) |
-| Windows · x64 | [下载 Windows 版](https://github.com/zhegong-996/youwu-studio/releases/download/0.1.26/Youwu-0.1.26-win-x64.exe) |
+| Mac · Apple 芯片 | [下载 Mac 版](https://github.com/zhegong-996/youwu-studio/releases/download/0.1.27/Youwu-0.1.27-mac-arm64.dmg) |
+| Windows · x64 | [下载 Windows 版](https://github.com/zhegong-996/youwu-studio/releases/download/0.1.27/Youwu-0.1.27-win-x64.exe) |
 
 [查看最新版本](https://github.com/zhegong-996/youwu-studio/releases/latest)　·　下载无需登录 GitHub
 
 Mac 打开安装包后，把「有物」拖入「应用程序」。Windows 运行下载的安装程序。当前版本尚未通过 Apple 公证，也没有 Windows 商业签名，系统可能提示开发者未验证。请仅从本页下载。
 
-## 第一次使用
+## 激活与更新
 
-- **有邀请码**　打开有物，粘贴邀请码，点「获取绑定请求」。把整行请求私发给邀请人，收到专属授权码后，在原电脑粘贴并激活。月度邀请从确认绑定起生效。
-- **有授权码**　直接粘贴并激活，之后可直接打开。
-- **已有作品**　在「设置 → 版本更新」检查并下载更新，保存工作后重启安装。也可以用上方安装包覆盖升级。请保留本机资料目录。
+**首次使用月度激活码**　请在准备长期使用的电脑上打开有物，联网粘贴激活码，点击「激活并开始创作」。首次激活成功时绑定这台电脑，自该时刻起使用一个自然月。原电脑重装应用后再输入原码，可以恢复剩余期限。
 
-作品和素材保存在本机。使用付费 AI 模型需自行配置相应服务，费用由服务商结算。
+**原来已有授权**　原授权继续有效。在「设置 → 版本更新」检查更新，保存工作后重启安装。也可以下载新版覆盖安装。请保留本机资料目录。
 
-请妥善保管邀请码、绑定请求和授权码。需要换机或续期时，请私下联系邀请人。
+激活时会发送激活码和设备标识的摘要。作品与素材保存在本机。使用付费 AI 模型需自行配置相应服务，费用由服务商结算。
+
+请勿分享激活码。需要换机或续期时，请私下联系邀请人。
