@@ -6,8 +6,8 @@
 
 | 电脑 | 安装包 |
 | --- | --- |
-| Mac · Apple 芯片 | [下载 Mac 版](https://github.com/zhegong-996/youwu-studio/releases/download/0.1.28/Youwu-0.1.28-mac-arm64.dmg) |
-| Windows · x64 | [下载 Windows 版](https://github.com/zhegong-996/youwu-studio/releases/download/0.1.28/Youwu-0.1.28-win-x64.exe) |
+| Mac · Apple 芯片 | [下载 Mac 版](https://github.com/zhegong-996/youwu-studio/releases/download/0.1.30/Youwu-0.1.30-mac-arm64.dmg) |
+| Windows · x64 | [下载 Windows 版](https://github.com/zhegong-996/youwu-studio/releases/download/0.1.30/Youwu-0.1.30-win-x64.exe) |
 
 [查看最新版本](https://github.com/zhegong-996/youwu-studio/releases/latest)　·　下载无需登录 GitHub
 
@@ -21,6 +21,21 @@ Mac 打开安装包后，把「有物」拖入「应用程序」。Windows 运�
 
 **原来已有授权**　原授权继续有效。在「设置 → 版本更新」检查更新，保存工作后重启安装。也可以下载新版覆盖安装。请保留本机资料目录。
 
-激活时会发送激活码和设备标识的摘要。作品与素材保存在本机。使用付费 AI 模型需自行配置相应服务，费用由服务商结算。
+## 连接模型与查看额度
+
+在有物左下角打开「模型与额度」，按需选择下列服务。只需粘贴自己的 API Key，点击「保存并查看额度」，也可以选「仅本次使用」。
+
+| 想做什么 | 在哪里获取 Key | 可查看的额度 |
+| --- | --- | --- |
+| 理解商品、策划和审片 | [DeepSeek 控制台](https://platform.deepseek.com/api_keys) | 官方返回的账户余额、充值余额和赠金 |
+| 生成图片和视频 | [可灵国内站开发者平台](https://klingai.com/dev) | 各资源包剩余量、总量和到期时间 |
+
+登录对应官网，在 API Key 管理中创建密钥。可灵只要填一次，就能连接尚未配置的图片和视频功能。已经使用其他服务的功能保持原样，可在「设置」中分别管理。暂时不连接模型，也可以在本机整理素材、剪辑和导出。
+
+点击「刷新额度」可重新查询。若服务商未返回余量，请点击「控制台」核对。可灵统计可能延迟约 12 小时。本机积分用于估算作品和每日预算，实际用量和费用以服务商账单为准。激活码不含第三方模型额度。
+
+## 隐私
+
+激活时会发送激活码和设备标识的摘要。作品和素材保存在本机。连接时仅向所选服务商核对账户，执行创作任务时会按需发送相关素材。请只在有物和对应服务商官网使用自己的 API Key，不要发送给邀请人。
 
 请勿分享激活码。需要换机或续期时，请私下联系邀请人。
