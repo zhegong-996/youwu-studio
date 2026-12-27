@@ -6,8 +6,8 @@
 
 | 电脑 | 安装包 |
 | --- | --- |
-| Mac · Apple 芯片 | [下载 Mac 版](https://github.com/zhegong-996/youwu-studio/releases/download/0.1.27/Youwu-0.1.27-mac-arm64.dmg) |
-| Windows · x64 | [下载 Windows 版](https://github.com/zhegong-996/youwu-studio/releases/download/0.1.27/Youwu-0.1.27-win-x64.exe) |
+| Mac · Apple 芯片 | [下载 Mac 版](https://github.com/zhegong-996/youwu-studio/releases/download/0.1.28/Youwu-0.1.28-mac-arm64.dmg) |
+| Windows · x64 | [下载 Windows 版](https://github.com/zhegong-996/youwu-studio/releases/download/0.1.28/Youwu-0.1.28-win-x64.exe) |
 
 [查看最新版本](https://github.com/zhegong-996/youwu-studio/releases/latest)　·　下载无需登录 GitHub
 
@@ -15,7 +15,9 @@ Mac 打开安装包后，把「有物」拖入「应用程序」。Windows 运�
 
 ## 激活与更新
 
-**首次使用月度激活码**　请在准备长期使用的电脑上打开有物，联网粘贴激活码，点击「激活并开始创作」。首次激活成功时绑定这台电脑，自该时刻起使用一个自然月。原电脑重装应用后再输入原码，可以恢复剩余期限。
+**首次激活**　请在准备长期使用的电脑上打开有物，联网粘贴激活码，点击「激活并开始创作」。首次激活成功时绑定这台电脑，可用期限从激活成功时起算，支持 7 天试用、月度、年度和永久。原电脑重装应用后再输入原码，可以恢复剩余期限。
+
+**续期与换绑**　联网授权自动核对续期，也可在设置中点击「核对授权」。换绑时在新电脑使用发码人提供的新码，到期时间不变。作品不会自动迁移。
 
 **原来已有授权**　原授权继续有效。在「设置 → 版本更新」检查更新，保存工作后重启安装。也可以下载新版覆盖安装。请保留本机资料目录。
 
