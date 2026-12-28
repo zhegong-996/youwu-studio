@@ -2,16 +2,22 @@
 
 用一张商品图和一句需求开始，制作商品图、分镜和营销视频。也可以从已有脚本、素材或视频接着创作。
 
-## 下载
+## 下载 0.1.31
 
 | 电脑 | 安装包 |
 | --- | --- |
-| Mac · Apple 芯片 | [下载 Mac 版](https://github.com/zhegong-996/youwu-studio/releases/download/0.1.30/Youwu-0.1.30-mac-arm64.dmg) |
-| Windows · x64 | [下载 Windows 版](https://github.com/zhegong-996/youwu-studio/releases/download/0.1.30/Youwu-0.1.30-win-x64.exe) |
+| Mac · Apple 芯片 | [下载 Mac 版](https://github.com/zhegong-996/youwu-studio/releases/download/0.1.31/Youwu-0.1.31-mac-arm64.dmg) |
+| Windows · x64 | [下载 Windows 版](https://github.com/zhegong-996/youwu-studio/releases/download/0.1.31/Youwu-0.1.31-win-x64.exe) |
 
 [查看最新版本](https://github.com/zhegong-996/youwu-studio/releases/latest)　·　下载无需登录 GitHub
 
 Mac 打开安装包后，把「有物」拖入「应用程序」。Windows 运行下载的安装程序。当前版本尚未通过 Apple 公证，也没有 Windows 商业签名，系统可能提示开发者未验证。请仅从本页下载。
+
+## 0.1.31 更新内容
+
+- **首页**　从「剪已有素材」开始，拖动调整图片和视频的顺序。画幅不同时可先预览再确认。
+- **创作工作区**　锁定一个镜头提修改要求，预览其他镜头时仍保留原修改范围。字幕可单独设置起止时间。
+- **成片交付**　合成期间可回首页查看进度。复核时可从当前播放位置返回编辑，视频和字幕支持一起导出、分项重试。
 
 ## 激活与更新
 
